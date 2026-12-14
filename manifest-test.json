@@ -1,12 +1,12 @@
 {
   "plugin": "ds-core",
   "canale": "test",
-  "versione": "0.24.2",
-  "pacchetto": "pacchetti/ds-core-0.24.2.zip",
-  "dimensione": 622423,
-  "sha256": "e468e353bde5d27ea9af61f40609e61478771af678831f5633406a4481684b7f",
+  "versione": "0.25.0",
+  "pacchetto": "pacchetti/ds-core-0.25.0.zip",
+  "dimensione": 650502,
+  "sha256": "7c3982269bacfebe8013a6990d97e136c45310c18fc5c11ed4d80c68598d0508",
   "algoritmo": "ed25519",
-  "firma": "poqCqiggx+La8fXVFB7J0M3YdwLFjMTLi6+bcRPp3RKadfOJ68kv0jKEhVpV+85a4d9UrKTW6es4EUcvdgpwBA==",
+  "firma": "tPAD3AzLeW793S+RITqVyGAu601HzN3phGOmXIV8nK2ei8kfJUCqMZxLRgbh+109CccHWU7v+7GHHt9vhJDSBA==",
   "chiave": "09beb996dd47e680",
-  "firmato": "2026-12-11T18:45:05Z"
+  "firmato": "2026-12-14T21:23:47Z"
 }
