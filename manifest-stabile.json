@@ -1,12 +1,17 @@
 {
   "plugin": "ds-core",
   "canale": "stabile",
-  "versione": "0.16.1",
-  "pacchetto": "pacchetti/ds-core-0.16.1.zip",
-  "dimensione": 147123,
-  "sha256": "285ea81f7689380aefb5186f84af361d87d6f571c77f01676b293ab45d39fbba",
+  "versione": "0.27.0",
+  "pacchetto": "pacchetti/ds-core-0.27.0.zip",
+  "dimensione": 728979,
+  "sha256": "529b9c8e49f4c1e22bfa149d616cacff16a06a77dca0a7f9231b8e6bceeca021",
+  "requires": "6.5",
+  "tested": "7.2",
+  "requires_php": "8.1",
   "algoritmo": "ed25519",
-  "firma": "YkHF1HE6WYAqng/KPnz1zzhWJCKRi1njsanjaM6lxlGu5QO8++hP554WY86TOMbmeIPtefbvz4Ku2/JXWUJsAA==",
+  "firma": "cDkC3pldCYXHZmRbS+9QdBHN9pezfmmR3R9ZUaVZGPNLQBFnwC5CUTHSB9ppUuo8j28b+ZcFUeBWdbQUbvMfDQ==",
   "chiave": "09beb996dd47e680",
-  "firmato": "2026-11-27T17:32:23Z"
+  "firmato": "2026-12-15T13:39:58Z",
+  "emesso": 1797341998,
+  "firma_manifest": "wUJcdxcBnWRlhpIhPzZKJLj2/39rl1BT1KDBL92+731TB5ikwq5fr7lYdJS5+jdQJr/Mi10RRwFLA6c+lNSNAw=="
 }
