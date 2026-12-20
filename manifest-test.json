@@ -1,17 +1,17 @@
 {
   "plugin": "ds-core",
   "canale": "test",
-  "versione": "0.30.3",
-  "pacchetto": "pacchetti/ds-core-0.30.3.zip",
-  "dimensione": 764755,
-  "sha256": "d7af665338a6bbd8aa5bb975d9645154d722232c789422087926670309c945cc",
+  "versione": "0.31.0",
+  "pacchetto": "pacchetti/ds-core-0.31.0.zip",
+  "dimensione": 770709,
+  "sha256": "d3f41813c10e111e1852ac65ed5202b18a62ad2171b26a944a1676c94a0584a8",
   "requires": "6.5",
   "tested": "7.2",
   "requires_php": "8.1",
   "algoritmo": "ed25519",
-  "firma": "c+D7WNykA3Q9jp7PgszL42DA8qGjPLJC8SwFC/9CINnTctsq02q5IPFaaL2C3q/uK4dVdTuCpftjtdjryFmpCg==",
+  "firma": "140cAoYsLvha5DmPgJigOMdVPeXKMDCioFG5KA5/vgzsV2VJf8p+tVZbmWhGexcF9QzxNFMwlofKiQ7TNeSwDw==",
   "chiave": "09beb996dd47e680",
-  "firmato": "2026-12-17T18:42:38Z",
-  "emesso": 1797532958,
-  "firma_manifest": "yyR6dshXBYeszDxqXi1YbWKr/c5q0j/JKz+sM9R6WqppMEzvS1iRfhDbtAK1Z65xrxZqk+qk7P5KCg9EQiayBw=="
+  "firmato": "2026-12-20T18:20:12Z",
+  "emesso": 1797790812,
+  "firma_manifest": "aLEajjWPdxH/1BUhMPx0JwjLL4kxpwkZzIzZPZW/rguTdqmZJnPuUN0jF0PQmzzGkDCtVhL5Nit2E8bitSw2BA=="
 }
